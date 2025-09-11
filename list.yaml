@@ -4,10 +4,10 @@ providers:
     solutions:
       - name: Power Monitoring
         url: https://github.com/DigitalShoestringSolutions/PowerMonitoring
-        minimum_version: v1.0.0
+        minimum_version: v2.0.0
+      - name: Job Tracking
+        url: https://github.com/DigitalShoestringSolutions/LocationTracking
+        minimum_version: v2.0.0
       - name: Downtime Monitoring
         url: https://github.com/DigitalShoestringSolutions/DowntimeMonitoring
-        minimum_version: v1.0.0
-      - name: Scrap Monitoring
-        url: https://github.com/DigitalShoestringSolutions/ScrapMonitoring
-        minimum_version: v1.0.0
+        minimum_version: v2.0.0
