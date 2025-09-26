@@ -2,14 +2,17 @@ providers:
   shoestring:
     name: Shoestring
     solutions:
-      - name: Power Monitoring
-        url: https://github.com/DigitalShoestringSolutions/PowerMonitoring
+      - name: Air Quality Monitoring
+        url: https://github.com/DigitalShoestringSolutions/AirQualityMonitoring
+        minimum_version: v3.0.0
+      - name: Downtime Monitoring
+        url: https://github.com/DigitalShoestringSolutions/DowntimeMonitoring
         minimum_version: v2.0.0
       - name: Job Tracking
         url: https://github.com/DigitalShoestringSolutions/LocationTracking
         minimum_version: v2.0.0
-      - name: Downtime Monitoring
-        url: https://github.com/DigitalShoestringSolutions/DowntimeMonitoring
+      - name: Power Monitoring
+        url: https://github.com/DigitalShoestringSolutions/PowerMonitoring
         minimum_version: v2.0.0
       - name: Temperature Monitoring
         url: https://github.com/DigitalShoestringSolutions/TemperatureMonitoring
@@ -17,6 +20,3 @@ providers:
       - name: Vibration Monitoring
         url: https://github.com/DigitalShoestringSolutions/VibrationMonitoring
         minimum_version: v1.0.0
-      - name: Air Quality Monitoring
-        url: https://github.com/DigitalShoestringSolutions/AirQualityMonitoring
-        minimum_version: v3.0.0
