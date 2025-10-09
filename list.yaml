@@ -2,6 +2,9 @@ providers:
   shoestring:
     name: Shoestring
     solutions:
+      - name: Air Particle Monitoring
+        url: https://github.com/DigitalShoestringSolutions/AirParticleMonitoring
+        minimum_version: v2.0.0
       - name: Air Quality Monitoring
         url: https://github.com/DigitalShoestringSolutions/AirQualityMonitoring
         minimum_version: v3.0.0
@@ -13,9 +16,6 @@ providers:
         minimum_version: v2.0.0
       - name: Power Monitoring
         url: https://github.com/DigitalShoestringSolutions/PowerMonitoring
-        minimum_version: v2.0.0
-      - name: Temperature Monitoring
-        url: https://github.com/DigitalShoestringSolutions/TemperatureMonitoring
         minimum_version: v2.0.0
       - name: Vibration Monitoring
         url: https://github.com/DigitalShoestringSolutions/VibrationMonitoring
