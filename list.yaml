@@ -11,6 +11,9 @@ providers:
       - name: Downtime Monitoring
         url: https://github.com/DigitalShoestringSolutions/DowntimeMonitoring
         minimum_version: v2.0.0
+      - name: Humidity Monitoring
+        url: https://github.com/DigitalShoestringSolutions/HumidityMonitoring
+        minimum_version: v1.0.0
       - name: Job Tracking
         url: https://github.com/DigitalShoestringSolutions/LocationTracking
         minimum_version: v2.0.0
