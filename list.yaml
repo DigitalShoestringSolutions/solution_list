@@ -11,7 +11,7 @@ providers:
       - name: Downtime Monitoring
         url: https://github.com/DigitalShoestringSolutions/DowntimeMonitoring
         minimum_version: v2.0.0
-      - name: Downtime Monitoring (Sensor Only)
+      - name: Downtime Monitoring - Sensor Only
         url: https://github.com/DigitalShoestringSolutions/DowntimeSensor
         minimum_version: v1.0.0
       - name: Flow Monitoring
